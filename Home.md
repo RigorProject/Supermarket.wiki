@@ -29,3 +29,28 @@ Now it's the right time to read our POM file (_A **Project Object Model** or POM
 ![POM](https://github.com/RigorProject/Supermarket/blob/master/UIs/POM1.PNG)
 ![POM](https://github.com/RigorProject/Supermarket/blob/master/UIs/POM2.PNG)
 ![POM](https://github.com/RigorProject/Supermarket/blob/master/UIs/POM3.PNG)
+
+As some configurations of our project  based on annotations here we have no web.xml and dispatcher-servlet.xml (front controller) inside the project.All the configurations simply happening through the java classes(Configuration Package).
+
+![](https://github.com/RigorProject/Supermarket/blob/master/UIs/Process.PNG)
+
+
+**Spring’s dispatcher servlet**: acts as a front controller between the Spring application and its clients. The dispatcher servlet intercepts all requests coming to the application and consults the Handler Mapping for which controller to be invoked to handle the requests.
+
+**Handler Mapping**: is responsible to find appropriate controllers that handle specific requests. The mapping between request URLs and controller classes is done via XML configuration or annotations.
+
+**Controller**: is responsible to process the requests by calling other business/service classes. The output can be attached to model objects which will be sent to the view. To know which view will be rendered, the controller consults the View Resolver.
+
+**View Resolver**: finds the physical view files from the logical names.
+
+**View**: physical view files which can be JSP, HTML, XML, Velocity template, etc.
+
+(For more information read this [article](http://www.codejava.net/frameworks/spring/spring-mvc-beginner-tutorial-with-spring-tool-suite-ide))
+
+### Configuring Hibernate 
+As the first step create empty schema called **supermarket_db**
+
+Now we must look at our hibernate configuration xml file which is located inside the resources folder 
+hibernate.cfg.xml
+Instead of using Hibernate XML mapping for model class , we embed JPA annotations directly into the model class as follows
+This is the entity class for product
