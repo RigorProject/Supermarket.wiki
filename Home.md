@@ -14,6 +14,15 @@ This project use Maven to create a simple Java project structure, and demonstrat
 * JDK 1.8
 * Eclipse Mass 
 
+### Prerequisites for this course
+
+This is not a beginner level implementation so before working with this project you must have some basic understanding about 
+* Java
+* Spring MVC 
+* Hibernate 
+* Maven 
+* MySQL
+
 First of all you need to have a good understanding on the project structure.If you wish to create the project in your own by referring the information in this wiki you can use two approaches to create it 
 * Directly create Maven web Project 
 * Create Dynamic web project and update it into Maven project 
