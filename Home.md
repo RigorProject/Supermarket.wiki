@@ -103,3 +103,11 @@ This is the entity class for product
 
 ![Product Entity Class](https://github.com/RigorProject/Supermarket/blob/master/UIs/P1.PNG)
 ![Product Entity Class](https://github.com/RigorProject/Supermarket/blob/master/UIs/P2.PNG)
+![Product Entity Class](https://github.com/RigorProject/Supermarket/blob/master/UIs/P3.PNG)
+
+Here you can see 4 major annotations that we have used
+
+* **@Entity** : which marks this class as an entity bean
+* **@Table**  : Here we can give a unique name for our table 
+* **@Column**: This annotation is used to specify the details of the column to which a field or property will be mapped
+* **@Id**     : By default, this annotation will automatically determine the most appropriate primary key generation strategy to be used  
