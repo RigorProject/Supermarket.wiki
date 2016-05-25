@@ -96,8 +96,10 @@ If you wish to have some more information about the hibenate.hbm2ddl.auto proper
 You may wonder :-0 why I am talking about this property this much, , reason is that if you set this property value into _create _when the we run the application it will destroy the existing data every time and creates new schema and if we set it to _update_ it'll only update the existing schema.
 So my suggestion is when you run this application for the first time set this property value to **create** and afterward you can change the value into **update**
 
-Below the property tags you can see set of tags called <mapping>. inside our mapping tag there is an attribute called "class" but in older way this mapping tag contains  <mapping resource="product.hbm.xml"/> ,resource attribute which contains the name to [XML mapping file](http://www.tutorialspoint.com/hibernate/hibernate_configuration.htm) of the class ,in older way an Object/relational mappings are usually defined in an XML document. This mapping file instructs Hibernate how to map the defined class or classes to the database tables
+Below the property tags you can see set of tags called **mapping**. inside our mapping tag there is an attribute called "class" but in older way this mapping tag contains  (_mapping resource="product.hbm.xml"_) ,resource attribute which contains the name to [XML mapping file](http://www.tutorialspoint.com/hibernate/hibernate_configuration.htm) of the class ,in older way an Object/relational mappings are usually defined in an XML document. This mapping file instructs Hibernate how to map the defined class or classes to the database tables
 
 Instead of using Hibernate XML mapping for model class , we embed JPA annotations directly into the model class as follows
 This is the entity class for product
 
+![Product Entity Class](https://github.com/RigorProject/Supermarket/blob/master/UIs/P1.PNG)
+![Product Entity Class](https://github.com/RigorProject/Supermarket/blob/master/UIs/P2.PNG)
