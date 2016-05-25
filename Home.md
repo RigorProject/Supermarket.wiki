@@ -91,7 +91,7 @@ So the list of possible options are,
 * **create-drop**: drop the schema at the end of the session.
 These options seem intended to be developers tools and not to facilitate any production level databases, you may want to have a look at the following question;
 
-If you wish to have some more information about the hibenate.hbm2ddl.auto property you can read these stackoverflow questions[Q1](http://stackoverflow.com/questions/221379/hibernate-hbm2ddl-auto-update-in-production) and [Q2](http://stackoverflow.com/questions/438146/hibernate-hbm2ddl-auto-possible-values-and-what-they-do)
+If you wish to have some more information about the hibenate.hbm2ddl.auto property you can read these stackoverflow questions [Q1](http://stackoverflow.com/questions/221379/hibernate-hbm2ddl-auto-update-in-production) and [Q2](http://stackoverflow.com/questions/438146/hibernate-hbm2ddl-auto-possible-values-and-what-they-do)
 
 You may wonder :-0 why I am talking about this property this much, , reason is that if you set this property value into _create _when the we run the application it will destroy the existing data every time and creates new schema and if we set it to _update_ it'll only update the existing schema.
 So my suggestion is when you run this application for the first time set this property value to **create** and afterward you can change the value into **update**
