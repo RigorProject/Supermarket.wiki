@@ -60,6 +60,24 @@ As some configurations of our project  based on annotations here we have no web.
 As the first step create empty schema called **supermarket_db**
 
 Now we must look at our hibernate configuration xml file which is located inside the resources folder 
-hibernate.cfg.xml
+(**hibernate.cfg.xml**)
+
+![Hibernate Configuration](https://github.com/RigorProject/Supermarket/blob/master/UIs/hibernateconfiguration.PNG)
+
+Let's see some important properties we have to configure
+
+* **hibernate.dialect**  : This property makes Hibernate generate the appropriate SQL for the chosen database.
+* **hibernate.connection.driver_class** : The JDBC driver class.
+* **hibernate.connection.url** : The JDBC URL to the database instance.
+* **hibernate.connection.username** : The database username.
+* **hibernate.connection.password** : The database password.
+* **hibernate.connection.pool_size** : Limits the number of connections waiting in the Hibernate database connection pool.
+* **hibernate.connection.autocommit** : Allows autocommit mode to be used for the JDBC connection.
+
+For more information read this [tutorial](http://www.tutorialspoint.com/hibernate/hibernate_configuration.htm)
+
+Please make sure that you have cahange_** hibernate.connection.username, hibernate.connection.password**_ into your databse username and password (if you forget to do this your application won't work :+1: )
+
+
 Instead of using Hibernate XML mapping for model class , we embed JPA annotations directly into the model class as follows
 This is the entity class for product
