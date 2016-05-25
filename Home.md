@@ -78,6 +78,23 @@ For more information read this [tutorial](http://www.tutorialspoint.com/hibernat
 
 Please make sure that you have cahange_** hibernate.connection.username, hibernate.connection.password**_ into your databse username and password (if you forget to do this your application won't work :+1: )
 
+I think it's a right time to look at what **hbm2ddl.auto**  property does 
+
+hibernate.hbm2ddl.auto Automatically validates or exports schema DDL to the database when the SessionFactory is created. With create-drop, the database schema will be dropped when the SessionFactory is closed explicitly.
+
+e.g. validate | update | create | create-drop
+So the list of possible options are,
+
+* **validate**: validate the schema, makes no changes to the database.
+* **update**: update the schema.
+* **create**: creates the schema, destroying previous data.
+* **create-drop**: drop the schema at the end of the session.
+These options seem intended to be developers tools and not to facilitate any production level databases, you may want to have a look at the following question;
+
+If you wish to have some more information about the hibenate.hbm2ddl.auto property you can read these stackoverflow questions[Q1](http://stackoverflow.com/questions/221379/hibernate-hbm2ddl-auto-update-in-production) and [Q2](http://stackoverflow.com/questions/438146/hibernate-hbm2ddl-auto-possible-values-and-what-they-do)
+
+You may wonder :-0 why I am talking about this property this much, , reason is that if you set this property value into _create _when the we run the application it will destroy the existing data every time and creates new schema and if we set it to _update_ it'll only update the existing schema.
+So my suggestion is when you run this application for the first time set this property value to **create** and afterward you can change the value into **update**
 
 Instead of using Hibernate XML mapping for model class , we embed JPA annotations directly into the model class as follows
 This is the entity class for product
