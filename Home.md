@@ -76,7 +76,7 @@ Let's see some important properties we have to configure
 
 For more information read this [tutorial](http://www.tutorialspoint.com/hibernate/hibernate_configuration.htm)
 
-Please make sure that you have cahange_** hibernate.connection.username, hibernate.connection.password**_ into your databse username and password (if you forget to do this your application won't work :+1: )
+Please make sure that you have cahange **hibernate.connection.username, hibernate.connection.password** into your databse username and password (if you forget to do this your application won't work :+1: )
 
 I think it's a right time to look at what **hbm2ddl.auto**  property does 
 
