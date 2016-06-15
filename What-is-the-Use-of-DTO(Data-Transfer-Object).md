@@ -12,3 +12,9 @@ Here are some articles that you can refer more on it
 http://stackoverflow.com/questions/30746894/dtos-with-different-granularity
 http://stackoverflow.com/questions/2680071/dto-or-domain-model-object-in-the-view-layer
 http://stackoverflow.com/questions/5722036/how-to-use-dto-in-jsf-spring-hibernate/5722956#5722956
+
+
+When we read the best practices in Hibernate 
+In this article https://docs.jboss.org/hibernate/orm/3.5/reference/en/html/best-practices.html it mention below information there 
+Use the open session in view pattern, or a disciplined assembly phase to avoid problems with unfetched data:
+Hibernate frees the developer from writing tedious Data Transfer Objects (DTO). In a traditional EJB architecture, DTOs serve dual purposes: first, they work around the problem that entity beans are not serializable; second, they implicitly define an assembly phase where all data to be used by the view is fetched and marshalled into the DTOs before returning control to the presentation tier. Hibernate eliminates the first purpose. Unless you are prepared to hold the persistence context (the session) open across the view rendering process, you will still need an assembly phase. Think of your business methods as having a strict contract with the presentation tier about what data is available in the detached objects. This is not a limitation of Hibernate. It is a fundamental requirement of safe transactional data access.
