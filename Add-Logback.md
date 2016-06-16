@@ -15,5 +15,8 @@ Simply go to your resources folder where your hibernate.cfg.xml located and crea
 
 I will explain the need and utilization of each later and don't forget to do MAVEN UPDATE before further proceed 
 
+Refer this article to understand about the Architecture of Logback
+http://logback.qos.ch/manual/architecture.html
+
 
 
