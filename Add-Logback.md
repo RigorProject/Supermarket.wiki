@@ -11,7 +11,7 @@ These are the dependencies that you need to add before using logback in your sys
 
 ### Now you need to add logback.xml file
 Simply go to your resources folder where your hibernate.cfg.xml located and create a new xml file called logback.xml.Content of the file should be like below 
-![](https://raw.githubusercontent.com/RigorProject/Supermarket/master/UIs/logback.PNG)
+![Logback.xml](https://github.com/RigorProject/Supermarket/blob/master/UIs/logback.PNG)
 
 I will explain the need and utilization of each later and don't forget to do MAVEN UPDATE before further proceed 
 
