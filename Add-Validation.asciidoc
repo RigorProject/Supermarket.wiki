@@ -21,6 +21,7 @@ https://github.com/RigorProject/Supermarket/blob/master/UIs/messeges.PNG
 
 
 Those message in “messages.properties” follows a specific pattern
+
 {ValidationAnnotationClass}.{model Object}.{fieldName}
 
 **3.	Add validation related (JSR303) annotations to entity class(POJO) **
