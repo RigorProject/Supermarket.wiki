@@ -17,7 +17,7 @@ In the project (Supermarket) we will use a form to accept input from user, so we
 
 During the validation process, In case of a validation failure, default error messages are shown. To override those defaults by custom messages from an external Message bundle [.properties file], we need to configure a “ResourceBundleMessageSource” (Method messageSource) and add the file named “messages.properties” in the application class path. 
 
-https://github.com/RigorProject/Supermarket/blob/master/UIs/messeges.PNG
+![](https://github.com/RigorProject/Supermarket/blob/master/UIs/messeges.PNG)
 
 
 Those message in “messages.properties” follows a specific pattern
@@ -26,12 +26,11 @@ Those message in “messages.properties” follows a specific pattern
 
 **3.	Add validation related (JSR303) annotations to entity class(POJO) **
 
-https://github.com/RigorProject/Supermarket/blob/master/UIs/validation.PNG
+![](https://github.com/RigorProject/Supermarket/blob/master/UIs/validation.PNG)
 
 **4.	Run the application**
 
-https://github.com/RigorProject/Supermarket/blob/master/UIs/validation.PNG
-
+![](https://github.com/RigorProject/Supermarket/blob/master/UIs/validation.PNG)
 
 
 
