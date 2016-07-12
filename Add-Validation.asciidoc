@@ -9,7 +9,7 @@ Following technologies are being used:
 
 **1.	Update pom.xml to include required dependencies for validation**
 
-https://github.com/RigorProject/Supermarket/blob/master/UIs/pomdependencies.PNG
+![](https://github.com/RigorProject/Supermarket/blob/master/UIs/pomdependencies.PNG)
 
 In the project (Supermarket) we will use a form to accept input from user, so we need to validate the user input. We will choose JSR303 Validation here, therefore we need to included “validation-api” which represents the specification, and “hibernate-validator” which represents an implementation of this specification.
 
