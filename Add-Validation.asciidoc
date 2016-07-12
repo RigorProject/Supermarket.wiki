@@ -26,7 +26,7 @@ Those message in “messages.properties” follows a specific pattern
 
 **3.	Add validation related (JSR303) annotations to entity class(POJO) **
 
-![](https://github.com/RigorProject/Supermarket/blob/master/UIs/validation.PNG)
+![]( https://github.com/RigorProject/Supermarket/blob/master/UIs/validation.PNG )
 
 **4.	Run the application**
 
